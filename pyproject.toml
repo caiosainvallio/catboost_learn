@@ -1,0 +1,17 @@
+[project]
+name = "catboost-learn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "catboost>=1.2.8",
+    "pandas>=2.3.2",
+    "xbooster>=0.2.6",
+    "xgboost>=2.1.4",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.30.1",
+]
