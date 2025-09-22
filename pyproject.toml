@@ -6,7 +6,9 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "catboost>=1.2.8",
+    "kagglehub>=0.3.13",
     "pandas>=2.3.2",
+    "seaborn>=0.13.2",
     "xbooster>=0.2.6",
     "xgboost>=2.1.4",
 ]
