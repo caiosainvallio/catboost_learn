@@ -9,6 +9,7 @@ dependencies = [
     "kagglehub>=0.3.13",
     "pandas>=2.3.2",
     "seaborn>=0.13.2",
+    "streamlit>=1.49.1",
     "xbooster>=0.2.6",
     "xgboost>=2.1.4",
 ]
